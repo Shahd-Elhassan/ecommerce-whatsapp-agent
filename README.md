@@ -4,6 +4,8 @@ An autonomous customer-service agent that sells through WhatsApp. It understands
 
 **Stack:** Python · FastAPI · SQLite / SQLAlchemy · Google Gemini (function calling, `v1beta`) · neonize (WhatsApp)
 
+**Demo video:** [Watch the 5-minute walkthrough](*REMOVED*)
+
 ## Example
 
 A single message asking about two products, adding one of each to the cart and checking out:
