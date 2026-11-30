@@ -77,15 +77,14 @@ uvicorn main:app --port 8000
 
 Expected output: `Uvicorn running on http://127.0.0.1:8000`. Interactive API docs: <http://localhost:8000/docs>
 
-### 2. Chat in the terminal (terminal 2, no phone needed)
+### 2. Chat in the terminal (terminal 2)
 
-Open a second terminal with the virtual environment active, in the project root:
+Simulates a WhatsApp customer in the terminal, so the agent can be tested without a phone. Open a second terminal with the virtual environment active, in the project root:
 
-```bash
-python simulate_chat.py [phone_number]
-```
+python simulate_chat.py                 # default simulated customer
+python simulate_chat.py 201000000002    # a specific simulated customer ID
 
-Use `/reset` to clear the session and `/exit` to quit.
+Each customer ID has its own cart and conversation. Use `/reset` to clear the session and `/exit` to quit.
 
 ### 3. Connect WhatsApp (terminal 2)
 
